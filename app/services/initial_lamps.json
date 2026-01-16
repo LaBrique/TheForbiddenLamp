@@ -1,0 +1,182 @@
+[
+  {
+    "id": "1",
+    "name": "Hue Essential lamp 1",
+    "type": "Extended color light",
+    "modelid": "LCA016",
+    "manufacturername": "Signify Netherlands B.V.",
+    "productname": "Hue Essential lamp",
+    "uniqueid": "00:17:88:01:0f:35:49:3d-0b",
+    "swversion": "1.126.9",
+    "swconfigid": "C5E603DA",
+    "productid": "LCA016-1-A19ECLv1",
+    "state": {
+      "on": false,
+      "bri": 100,
+      "hue": 10000,
+      "sat": 254,
+      "effect": "none",
+      "xy": [0.4693, 0.4752],
+      "ct": 367,
+      "alert": "select",
+      "colormode": "hs",
+      "mode": "homeautomation",
+      "reachable": true
+    },
+    "swupdate": {
+      "state": "noupdates",
+      "lastinstall": "2025-10-22T19:04:53"
+    },
+    "capabilities": {
+      "certified": true,
+      "control": {
+        "mindimlevel": 2000,
+        "maxlumen": 806,
+        "colorgamuttype": "C",
+        "colorgamut": [
+          [0.6915, 0.3083],
+          [0.1700, 0.7000],
+          [0.1532, 0.0475]
+        ],
+        "ct": {
+          "min": 153,
+          "max": 447
+        }
+      },
+      "streaming": {
+        "renderer": true,
+        "proxy": true
+      }
+    },
+    "config": {
+      "archetype": "classicbulb",
+      "function": "mixed",
+      "direction": "omnidirectional",
+      "startup": {
+        "mode": "safety",
+        "configured": true
+      }
+    },
+    "connected": false
+  },
+  {
+    "id": "2",
+    "name": "Hue Essential lamp 2",
+    "type": "Extended color light",
+    "modelid": "LCA016",
+    "manufacturername": "Signify Netherlands B.V.",
+    "productname": "Hue Essential lamp",
+    "uniqueid": "00:17:88:01:0f:35:49:3d-0c",
+    "swversion": "1.126.9",
+    "swconfigid": "C5E603DA",
+    "productid": "LCA016-1-A19ECLv1",
+    "state": {
+      "on": false,
+      "bri": 200,
+      "hue": 20000,
+      "sat": 200,
+      "effect": "none",
+      "xy": [0.4693, 0.4752],
+      "ct": 367,
+      "alert": "select",
+      "colormode": "hs",
+      "mode": "homeautomation",
+      "reachable": true
+    },
+    "swupdate": {
+      "state": "noupdates",
+      "lastinstall": "2025-10-22T19:04:53"
+    },
+    "capabilities": {
+      "certified": true,
+      "control": {
+        "mindimlevel": 2000,
+        "maxlumen": 806,
+        "colorgamuttype": "C",
+        "colorgamut": [
+          [0.6915, 0.3083],
+          [0.1700, 0.7000],
+          [0.1532, 0.0475]
+        ],
+        "ct": {
+          "min": 153,
+          "max": 447
+        }
+      },
+      "streaming": {
+        "renderer": true,
+        "proxy": true
+      }
+    },
+    "config": {
+      "archetype": "classicbulb",
+      "function": "mixed",
+      "direction": "omnidirectional",
+      "startup": {
+        "mode": "safety",
+        "configured": true
+      }
+    },
+    "connected": false
+  },
+  {
+    "id": "3",
+    "name": "Hue Essential lamp 3",
+    "type": "Extended color light",
+    "modelid": "LCA016",
+    "manufacturername": "Signify Netherlands B.V.",
+    "productname": "Hue Essential lamp",
+    "uniqueid": "00:17:88:01:0f:35:49:3d-0d",
+    "swversion": "1.126.9",
+    "swconfigid": "C5E603DA",
+    "productid": "LCA016-1-A19ECLv1",
+    "state": {
+      "on": false,
+      "bri": 254,
+      "hue": 30000,
+      "sat": 150,
+      "effect": "none",
+      "xy": [0.4693, 0.4752],
+      "ct": 367,
+      "alert": "select",
+      "colormode": "hs",
+      "mode": "homeautomation",
+      "reachable": true
+    },
+    "swupdate": {
+      "state": "noupdates",
+      "lastinstall": "2025-10-22T19:04:53"
+    },
+    "capabilities": {
+      "certified": true,
+      "control": {
+        "mindimlevel": 2000,
+        "maxlumen": 806,
+        "colorgamuttype": "C",
+        "colorgamut": [
+          [0.6915, 0.3083],
+          [0.1700, 0.7000],
+          [0.1532, 0.0475]
+        ],
+        "ct": {
+          "min": 153,
+          "max": 447
+        }
+      },
+      "streaming": {
+        "renderer": true,
+        "proxy": true
+      }
+    },
+    "config": {
+      "archetype": "classicbulb",
+      "function": "mixed",
+      "direction": "omnidirectional",
+      "startup": {
+        "mode": "safety",
+        "configured": true
+      }
+    },
+    "connected": false
+  }
+]
