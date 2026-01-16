@@ -854,7 +854,7 @@ typescript: ^5.3.0
 
 ```bash
 # Clone du projet
-git clone <repository-url>
+git clone git@github.com:LaBrique/TheForbiddenLamp.git
 cd TheForbiddenLamp
 
 # Installation des dépendances
